@@ -18,14 +18,7 @@ XML provides a structural representation of data that can be implemented broadly
 
 XML, which provides a data standard that can encode the content, semantics, and schemata for a wide variety of cases ranging from simple to complex, can be used to mark up the following:
 
-    An ordinary document.
-    A structured record, such as an appointment record or purchase order.
-    An object with data and methods, such as the persistent form of a Java object or ActiveX control.
-    A data record, such as the result set of a query.
-    Meta-content about a Web site, such as Channel Definition Format (CDF).
-    Graphical presentation, such as an application's user interface.
-    Standard schema entities and types.
-    All links between information and people on the Web.
+An ordinary document. A structured record, such as an appointment record or purchase order.  An object with data and methods, such as the persistent form of a Java object or ActiveX control. A data record, such as the result set of a query.  Meta-content about a Web site, such as Channel Definition Format (CDF).Graphical presentation, such as an application's user interface. Standard schema entities and types. All links between information and people on the Web.
 
 Once the data is on the client desktop, it can be manipulated, edited, and presented in multiple views, without return trips to the server. Servers can now become more scalable, due to lower computational and bandwidth loads. Also, since data is exchanged in the XML format, it can be easily merged from different sources.
 
@@ -109,12 +102,7 @@ Benefiting from XML
 
 XML brings so much power and flexibility to Web-based applications, it provides a number of compelling benefits to developers and users:
 
-    More meaningful searches
-    Development of flexible Web applications
-        Data integration from disparate sources
-        Local computation and manipulation of data
-        Multiple views of the data
-        Granular updates
+More meaningful searches Development of flexible Web applications Data integration from disparate sources Local computation and manipulation of data Mulltiple views of the data Granular updates
 
 More Meaningful Searches
 
