@@ -4,11 +4,7 @@ The Web has enabled us to communicate with anyone, anywhere. Widely-accepted sta
 
 Although visual and user interface standards are a necessary layer, they are insufficient for representing and managing data. Today, the Internet is merely an access medium to text and pictures. There are no standards for intelligent search, data exchange, adaptive presentation, and personalization. The Internet must go beyond setting an information access and display standard. It must set an information understanding standard, a common way of representing data so software can better search, move, display, and manipulate information hidden in contextual obscurity. HTML cannot do this because it is a format that describes how a Web page should look; it does not represent data. For example, HTML does not:
 
-    provide a standard way for a doctor to send a prescription to a pharmacist.
-    enable a medical laboratory to publish statistical information in a format that any receiver can analyze.
-    describe an electronic payment in a form that any recipient can decode and process.
-    provide a standard way to search law libraries for all litigation documents about a certain topic.
-    specify how information in a company catalog can be transmitted in a way that allows a salesman to work offline, show the catalog to clients, take orders, and upload those orders in a standard format.
+provide a standard way for a doctor to send a prescription to a pharmacist. enable a medical laboratory to publish statistical information in a format that any receiver can analyze. describe an electronic payment in a form that any recipient can decode and process. provide a standard way to search law libraries for all litigation documents about a certain topic.specify how information in a company catalog can be transmitted in a way that allows a salesman to work offline, show the catalog to clients, take orders, and upload those orders in a standard format.
 
 In short, while HTML provides rich facilities for display, it does not provide any standards-based way to manage data.
 
